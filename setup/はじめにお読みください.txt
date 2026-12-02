@@ -1,0 +1,12 @@
+Excel AIアシスタント の入れ方
+
+1. このフォルダーの「install-excel-ai.bat」をダブルクリック
+   （「WindowsによってPCが保護されました」と出たら「詳細情報」→「実行」）
+2. 「完了しました」と出たら、Excelをすべて閉じて開き直す
+3. ホームタブの右端の「AIアシスタント」ボタンを押す
+4. 右のパネルの設定に、Claude の APIキーを貼り付けて「保存」
+   （APIキーは https://console.anthropic.com で作れます）
+
+やめたいとき：「uninstall-excel-ai.bat」をダブルクリック
+
+対応：Microsoft 365 の Excel（Windows）
