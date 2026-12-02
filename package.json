@@ -1,0 +1,17 @@
+{
+  "name": "excel-ai",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.9.0",
+    "esbuild": "^0.28.2",
+    "xlsx": "^0.18.5"
+  }
+}

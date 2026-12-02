@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excel AIアシスタント</title>
+<script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+<link rel="stylesheet" href="taskpane.css">
+</head>
+<body>
+<header>
+  <strong>Excel AIアシスタント</strong>
+  <span>
+    <button id="newchat" title="新しい会話">🗒️</button>
+    <button id="open-settings" title="設定">⚙️</button>
+  </span>
+</header>
+
+<section id="settings" hidden>
+  <h2>設定</h2>
+  <label>Claude APIキー
+    <input id="apikey" type="password" placeholder="sk-ant-..." autocomplete="off">
+  </label>
+  <p class="note">管理者から配られたキーを貼り付けてください。キーはこのパソコンのExcelの中だけに保存されます。</p>
+  <label>AIモデル
+    <select id="model">
+      <option value="claude-opus-5-5">Claude Opus 5.5（標準・高性能）</option>
+      <option value="claude-sonnet-5-5">Claude Sonnet 5.5（速い・安い）</option>
+    </select>
+  </label>
+  <button id="save-settings" class="primary">保存</button>
+</section>
+
+<main id="main">
+  <div id="log"></div>
+  <div id="quick"></div>
+  <div id="pending"></div>
+  <div class="composer">
+    <textarea id="input" rows="3" placeholder="やりたいことを書いてください（Ctrl+Enterで送信）"></textarea>
+    <div class="row">
+      <button id="attach" title="ファイルを添付">📎 添付</button>
+      <input id="file" type="file" multiple hidden accept=".csv,.tsv,.txt,.xlsx,.xlsm,.xls,.pdf,.png,.jpg,.jpeg,.gif,.webp,.json">
+      <button id="send" class="primary">送信</button>
+    </div>
+  </div>
+</main>
+<script src="taskpane.js"></script>
+</body>
+</html>
